@@ -1,0 +1,5 @@
+{
+  "name": "Stack-Messaging Demo",
+  "description": "A demonstration of a Linked-List based Stack data structure applied to a WhatsApp-style messaging interface, visualizing PUSH/POP operations and LIFO behavior.",
+  "requestFramePermissions": []
+}
